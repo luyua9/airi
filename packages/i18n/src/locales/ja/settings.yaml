@@ -1288,6 +1288,8 @@ pages:
         description: AIRIが提供する公式AIプロバイダー。
         speech-title: 公式音声プロバイダー
         speech-description: AIRIが提供する公式テキスト読み上げプロバイダー。
+        speech-streaming-title: Official Streaming Speech Provider
+        speech-streaming-description: Official low-latency text-to-speech provider by AIRI (bidirectional WebSocket).
         transcription-title: 公式文字起こしプロバイダー
         transcription-description: AIRIが提供する公式の音声テキスト変換プロバイダー。
       transcriptions:
@@ -1565,6 +1567,35 @@ vrm:
   skybox:
     skybox-intensity: スカイボックスの強度
     skybox-specular-mix: 鏡面反射の混合
+spine:
+  title: Spine Settings
+  scale-and-position:
+    title: Scale And Position
+    scale: Scale
+    x: X
+    'y': 'Y'
+  theme-color-from-model:
+    title: Extract colors from model
+    button-extract:
+      title: Extract
+  animation:
+    title: Animation
+    idle-animation: Idle Animation
+    mix-duration: Mix Duration (seconds)
+    speed: Animation Speed
+  variant:
+    title: Variant
+    current-variant: Active Variant
+  skin:
+    title: Skin
+    current-skin: Current Skin
+  rendering:
+    title: Rendering
+    max-fps: Maximum FPS
+    render-scale: Render Scale
+  fps:
+    options:
+      unlimited: Unlimited
 websocket-secure-enabled:
   title: セキュア WebSocket (WSS) を有効にする
   description: >-
